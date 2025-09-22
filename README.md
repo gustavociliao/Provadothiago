@@ -58,3 +58,10 @@ Ao executar o último comando, um menu interativo aparecerá no seu terminal par
 ## 📁 Estrutura de Arquivos
 
 O projeto está organizado da seguinte forma:
+
+├── Aluno.ts            # (Model) Classe que representa o aluno e suas regras de negócio.
+
+├── AlunoController.ts  # (Controller) Classe que gerencia a interação com o usuário.
+
+├── index.ts            # Ponto de entrada da aplicação.
+└── ...                 # Outros arquivos de configuração (package.json, tsconfig.json etc).
